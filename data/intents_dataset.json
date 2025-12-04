@@ -1,0 +1,148 @@
+{
+  "intents": [
+    {
+      "intent": "salutation",
+      "examples": [
+        "Bonjour",
+        "Salut",
+        "Hello",
+        "Bonsoir",
+        "Hey",
+        "Coucou EduMind",
+        "Bonjour, comment ça va ?",
+        "Salut ! Comment tu vas ?",
+        "Yo",
+        "Bonsoir, j'ai besoin d'aide",
+        "Bonjour EduMind",
+        "Hi there"
+      ]
+    },
+    {
+      "intent": "aide_devoir",
+      "examples": [
+        "J'ai besoin d'aide pour mon devoir de mathématiques",
+        "Peux-tu m'aider avec mes exercices ?",
+        "J'ai un problème dans mon devoir",
+        "Je ne comprends pas mon exercice de physique",
+        "Aide-moi à résoudre ce problème",
+        "J'ai des devoirs en chimie, tu peux m'aider ?",
+        "Comment faire cet exercice ?",
+        "Je bloque sur un exercice",
+        "Mon devoir de français est difficile",
+        "J'ai besoin d'assistance pour mon travail",
+        "Peux-tu m'expliquer comment résoudre ça ?",
+        "J'ai un devoir à rendre demain",
+        "Help avec mon assignment",
+        "Je suis coincé sur une question"
+      ]
+    },
+    {
+      "intent": "explication_concept",
+      "examples": [
+        "Explique-moi la théorie de la relativité",
+        "C'est quoi la photosynthèse ?",
+        "Comment fonctionne la blockchain ?",
+        "Qu'est-ce qu'une fonction récursive ?",
+        "Peux-tu m'expliquer les intégrales ?",
+        "Je ne comprends pas le concept de polymorphisme",
+        "Qu'est-ce que la mitose ?",
+        "Explique-moi la différence entre TCP et UDP",
+        "Comment marche l'apprentissage par renforcement ?",
+        "C'est quoi la révolution française ?",
+        "Définis le gradient en mathématiques",
+        "Qu'est-ce qu'un algorithme de tri ?",
+        "Explique le principe de l'induction électromagnétique",
+        "Comment fonctionne la mémoire RAM ?"
+      ]
+    },
+    {
+      "intent": "recherche_ressource",
+      "examples": [
+        "Trouve-moi des cours sur Python",
+        "Je cherche des vidéos sur la mécanique quantique",
+        "Recommande-moi des livres sur l'IA",
+        "Où puis-je trouver des exercices de calcul ?",
+        "As-tu des ressources sur le machine learning ?",
+        "Je veux des tutoriels sur React",
+        "Cherche des articles sur la cryptographie",
+        "Des PDF sur la thermodynamique ?",
+        "Je besoin de documentation sur Docker",
+        "Quelles sont les meilleures ressources pour apprendre SQL ?",
+        "Donne-moi des MOOCs sur la data science",
+        "Des exercices corrigés de probabilités",
+        "Je cherche des cours en ligne gratuits",
+        "Recommande des chaînes YouTube éducatives"
+      ]
+    },
+    {
+      "intent": "planification",
+      "examples": [
+        "Aide-moi à planifier ma semaine d'études",
+        "Comment organiser mon temps pour réviser ?",
+        "Créer un planning de révision",
+        "J'ai 3 examens le mois prochain, comment m'organiser ?",
+        "Fais-moi un programme d'étude",
+        "Comment gérer mon emploi du temps ?",
+        "J'ai besoin d'un calendrier de révision",
+        "Planifie mes sessions d'étude",
+        "Organise mes deadlines",
+        "Comment prioriser mes devoirs ?",
+        "Aide-moi à créer un schedule",
+        "Je dois réviser pour 5 matières",
+        "Comment répartir mon temps d'étude ?",
+        "Créer un plan d'étude pour le semestre"
+      ]
+    },
+    {
+      "intent": "info_administrative",
+      "examples": [
+        "Quelles sont les dates des examens ?",
+        "Comment s'inscrire aux cours ?",
+        "Quels sont les horaires de la bibliothèque ?",
+        "Où trouver le règlement intérieur ?",
+        "Comment contacter l'administration ?",
+        "Procédure de validation des crédits",
+        "Dates de rentrée",
+        "Comment obtenir une bourse ?",
+        "Qui est le responsable de la filière ?",
+        "Règles d'assiduité",
+        "Comment faire une demande de stage ?",
+        "Calendrier académique",
+        "Modalités d'examen",
+        "Contact du service scolarité"
+      ]
+    },
+    {
+      "intent": "evaluation",
+      "examples": [
+        "Teste mes connaissances en algèbre",
+        "Donne-moi un quiz sur la biologie",
+        "Je veux évaluer mon niveau",
+        "Crée un test pour moi",
+        "Pose-moi des questions sur JavaScript",
+        "Quiz de révision",
+        "Je veux vérifier ce que j'ai appris",
+        "Donne-moi des questions d'entraînement",
+        "Évalue ma compréhension",
+        "Un QCM sur l'histoire",
+        "Teste-moi sur les réseaux informatiques",
+        "Des questions pour réviser",
+        "Je veux m'auto-évaluer",
+        "Exercices d'application"
+      ]
+    },
+    {
+      "intent": "unknown",
+      "examples": [
+        "qsdflkjqsdfkj",
+        "123456",
+        "...",
+        "hein ?",
+        "wtf",
+        "aucune idée",
+        "random stuff",
+        "blabla"
+      ]
+    }
+  ]
+}

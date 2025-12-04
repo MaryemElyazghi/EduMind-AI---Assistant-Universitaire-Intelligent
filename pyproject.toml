@@ -1,0 +1,62 @@
+[tool.poetry]
+name = "edumind-ai"
+version = "1.0.0"
+description = "Assistant IA universitaire intelligent avec NLP, agents et web sémantique"
+authors = ["Equipe EduMind AI"]
+readme = "README.md"
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.109.0"
+uvicorn = {extras = ["standard"], version = "^0.27.0"}
+pydantic = "^2.5.0"
+pydantic-settings = "^2.1.0"
+python-dotenv = "^1.0.0"
+langchain = "^0.1.0"
+langchain-community = "^0.0.13"
+langchain-openai = "^0.0.5"
+spacy = "^3.7.0"
+scikit-learn = "^1.4.0"
+numpy = "^1.26.0"
+pandas = "^2.1.0"
+sentence-transformers = "^2.3.0"
+torch = "^2.1.0"
+streamlit = "^1.30.0"
+sqlalchemy = "^2.0.0"
+redis = "^5.0.0"
+requests = "^2.31.0"
+openai = "^1.10.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.0"
+pytest-asyncio = "^0.23.0"
+pytest-cov = "^4.1.0"
+black = "^24.0.0"
+flake8 = "^7.0.0"
+mypy = "^1.8.0"
+isort = "^5.13.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 88
+target-version = ['py311']
+
+[tool.isort]
+profile = "black"
+line_length = 88
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+python_functions = "test_*"
+addopts = "-v --cov=src --cov-report=term-missing"
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false

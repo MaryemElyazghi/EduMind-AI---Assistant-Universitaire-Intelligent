@@ -4,7 +4,7 @@ Configuration centralisée pour EduMind AI
 import os
 from pathlib import Path
 from pydantic_settings import BaseSettings
-from dotenv import load_load_dotenv
+from dotenv import load_dotenv
 
 # Charger les variables d'environnement
 load_dotenv()

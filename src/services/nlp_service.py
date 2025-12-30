@@ -8,10 +8,15 @@ from src.models.intent import Entity
 
 class NLPService:
     """Service de traitement du langage naturel"""
-    
+
     def __init__(self):
         print(f"🔧 Chargement du modèle spaCy: {settings.SPACY_MODEL}")
-        self.nlp = spacy.load(settings.SPACY_MODEL)
+        try:
+            self.nlp = spacy.load(settings.SPACY_MODEL)
+            print(f"✅ Modèle {settings.SPACY_MODEL} chargé avec succès")
+        except OSError:
+            print(f"⚠️ Modèle {settings.SPACY_MODEL} non trouvé, utilisation d'un modèle vide français")
+            self.nlp = spacy.blank("fr")
         
         # Entités personnalisées pour le domaine académique
         self.academic_subjects = {
